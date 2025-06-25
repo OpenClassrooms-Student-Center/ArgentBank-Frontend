@@ -1,0 +1,308 @@
+@use '../../Styles/variables' as variables;
+
+/* ========================
+   Container principal
+======================== */
+.profile-container {
+    background-color: variables.$color-white;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: variables.$space-2xl;
+}
+
+/* ========================
+   Header du profil
+======================== */
+.profile-header {
+    background-color: variables.$color-purple-dark;
+    color: variables.$color-white;
+    padding: variables.$space-base 0;
+    text-align: center;
+    width: 100%;
+    margin-bottom: variables.$space-base;
+
+    h1 {
+        font-size: variables.$space-3xl;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* ========================
+   Bouton Modifier nom
+======================== */
+.profile-edit-button {
+    border: none;
+    border-radius: variables.$size-m;
+    border-color: variables.$color-green;
+    background-color: variables.$color-green;
+    color: variables.$color-white;
+    font-weight: bold;
+    padding: variables.$size-l;
+    margin-top: variables.$space-base;
+    width: variables.$size-7xl;
+    text-align: center;
+    cursor: pointer;
+
+    @media (max-width: variables.$breakpoint-md) {
+        width: auto;
+        padding: variables.$size-l variables.$size-xl;
+    }
+}
+
+/* ========================
+   Formulaire édition
+======================== */
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: variables.$space-base;
+    margin-top: variables.$space-base;
+    padding: variables.$space-base;
+
+    input {
+        padding: variables.$size-l;
+        font-size: variables.$space-base;
+        border: 1px solid variables.$color-gray-light;
+        border-radius: variables.$size-m;
+        width: 300px;
+        max-width: 80%;
+    }
+
+    button {
+        padding: variables.$size-l variables.$size-xl;
+        font-size: variables.$space-base;
+        font-weight: bold;
+        border: none;
+        border-radius: variables.$size-m;
+        cursor: pointer;
+        width: 180px;
+        max-width: 90%;
+        transition: background-color 0.2s ease;
+
+        &:first-of-type {
+            background-color: variables.$color-green;
+            color: variables.$color-white;
+        }
+
+        &:last-of-type {
+            background-color: variables.$color-gray-medium;
+            color: variables.$color-white;
+        }
+
+        @media (max-width: variables.$breakpoint-md) {
+            width: 100%;
+        }
+    }
+}
+
+/* ========================
+   Liste des comptes
+======================== */
+.profile-accounts {
+    display: flex;
+    flex-direction: column;
+    gap: variables.$size-6xl;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.profile-account {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: variables.$color-gray-medium;
+    color: white;
+    padding: variables.$space-xxl variables.$space-2xl;
+    margin: 0 variables.$size-6xl;
+    width: calc(100vw - 250px);
+    border-radius: variables.$size-m;
+    box-sizing: border-box;
+    box-shadow: 0 variables.$size-sm variables.$size-m rgba(0, 0, 0, 0.1);
+    text-align: left;
+
+    @media (max-width: variables.$breakpoint-md) {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: variables.$space-xl;
+        margin: 0 variables.$space-base;
+        width: auto;
+    }
+}
+
+.profile-btn {
+    padding: variables.$size-l variables.$size-xl;
+    background-color: variables.$color-green;
+    color: variables.$color-white;
+    font-size: variables.$space-base;
+    font-weight: bold;
+    border: none;
+    border-radius: variables.$size-m;
+    cursor: pointer;
+
+    @media (max-width: variables.$breakpoint-md) {
+        width: 100%;
+        margin-top: variables.$space-base;
+    }
+}
+
+/* ========================
+   Bloc edit-profile
+======================== */
+.edit-profile {
+    background-color: variables.$color-white;
+    max-width: 400px;
+    margin: variables.$space-2xl auto;
+    padding: variables.$space-2xl;
+    border-radius: variables.$space-s;
+    text-align: center;
+    color: variables.$color-blue-dark;
+
+    h2 {
+        margin-bottom: variables.$space-xl;
+    }
+}
+
+/* ========================
+   Champ input-wrapper
+======================== */
+.input-wrapper {
+    width: 100%;
+    max-width: 80%;
+    margin-bottom: variables.$space-base;
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: variables.$space-xs;
+        color: variables.$color-blue-dark;
+    }
+
+    input {
+        width: 100%;
+        padding: variables.$space-s;
+        font-size: variables.$space-base;
+        border: 1px solid variables.$color-border-light;
+        border-radius: variables.$size-s;
+
+        &:disabled {
+            background-color: variables.$color-bg-very-light;
+            color: variables.$color-gray-lighter;
+        }
+    }
+}
+
+/* ========================
+   Groupe de boutons
+======================== */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: variables.$space-base;
+    margin-top: variables.$space-xl;
+
+    .btn {
+        background-color: variables.$color-green;
+        color: variables.$color-white;
+        padding: variables.$space-sm variables.$space-2xl;
+        border: none;
+        border-radius: variables.$size-s;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+            background-color: variables.$color-dark-green;
+        }
+
+        &.cancel {
+            background-color: variables.$color-gray-medium;
+        }
+    }
+}
+
+/* ========================
+   Messages
+======================== */
+.success-message,
+.error-message {
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.success-message {
+    color: green;
+}
+
+.error-message {
+    color: red;
+}
+
+/* ========================
+   📱 Responsive mobile
+======================== */
+@media (max-width: variables.$breakpoint-md) {
+    .profile-container {
+        gap: variables.$space-xl;
+    }
+
+    .profile-header h1 {
+        font-size: variables.$font-md;
+    }
+
+    .profile-edit-button {
+        width: auto;
+        padding: variables.$size-l variables.$size-xl;
+    }
+
+    .edit-form {
+        padding: variables.$space-base;
+
+        input {
+            width: 100%;
+        }
+
+        button {
+            width: 100%;
+        }
+    }
+
+    .profile-accounts {
+        gap: variables.$space-2xl;
+    }
+
+    .profile-account {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: variables.$space-xl;
+        margin: 0 variables.$space-base;
+        width: auto;
+    }
+
+    .profile-btn {
+        width: 100%;
+        margin-top: variables.$space-base;
+    }
+
+    .edit-profile {
+        margin: variables.$space-xl auto;
+        padding: variables.$space-xl;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: center;
+
+        .btn {
+            width: 100%;
+        }
+    }
+
+    .input-wrapper {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,287 @@
+@charset "UTF-8";
+/* ========================
+   Container principal
+======================== */
+.profile-container {
+  background-color: #fff;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ========================
+   Header du profil
+======================== */
+.profile-header {
+  background-color: #12002b;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+.profile-header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========================
+   Bouton Modifier nom
+======================== */
+.profile-edit-button {
+  border: none;
+  border-radius: 5px;
+  border-color: #00bc77;
+  background-color: #00bc77;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px;
+  margin-top: 1rem;
+  width: 120px;
+  text-align: center;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .profile-edit-button {
+    width: auto;
+    padding: 10px 20px;
+  }
+}
+
+/* ========================
+   Formulaire édition
+======================== */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem;
+}
+.edit-form input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 5px;
+  width: 300px;
+  max-width: 80%;
+}
+.edit-form button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 180px;
+  max-width: 90%;
+  transition: background-color 0.2s ease;
+}
+.edit-form button:first-of-type {
+  background-color: #00bc77;
+  color: #fff;
+}
+.edit-form button:last-of-type {
+  background-color: #333;
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .edit-form button {
+    width: 100%;
+  }
+}
+
+/* ========================
+   Liste des comptes
+======================== */
+.profile-accounts {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-account {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  padding: 1.5rem 2rem;
+  margin: 0 100px;
+  width: calc(100vw - 250px);
+  border-radius: 5px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .profile-account {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.3rem;
+    margin: 0 1rem;
+    width: auto;
+  }
+}
+
+.profile-btn {
+  padding: 10px 20px;
+  background-color: #00bc77;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .profile-btn {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+/* ========================
+   Bloc edit-profile
+======================== */
+.edit-profile {
+  background-color: #fff;
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  color: #2c3e50;
+}
+.edit-profile h2 {
+  margin-bottom: 1.3rem;
+}
+
+/* ========================
+   Champ input-wrapper
+======================== */
+.input-wrapper {
+  width: 100%;
+  max-width: 80%;
+  margin-bottom: 1rem;
+}
+.input-wrapper label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #2c3e50;
+}
+.input-wrapper input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.input-wrapper input:disabled {
+  background-color: #eee;
+  color: #999;
+}
+
+/* ========================
+   Groupe de boutons
+======================== */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.3rem;
+}
+.button-group .btn {
+  background-color: #00bc77;
+  color: #fff;
+  padding: 0.6rem 2rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.button-group .btn:hover {
+  background-color: #00965d;
+}
+.button-group .btn.cancel {
+  background-color: #333;
+}
+
+/* ========================
+   Messages
+======================== */
+.success-message,
+.error-message {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.success-message {
+  color: green;
+}
+
+.error-message {
+  color: red;
+}
+
+/* ========================
+   📱 Responsive mobile
+======================== */
+@media (max-width: 768px) {
+  .profile-container {
+    gap: 1.3rem;
+  }
+  .profile-header h1 {
+    font-size: 1.2rem;
+  }
+  .profile-edit-button {
+    width: auto;
+    padding: 10px 20px;
+  }
+  .edit-form {
+    padding: 1rem;
+  }
+  .edit-form input {
+    width: 100%;
+  }
+  .edit-form button {
+    width: 100%;
+  }
+  .profile-accounts {
+    gap: 2rem;
+  }
+  .profile-account {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.3rem;
+    margin: 0 1rem;
+    width: auto;
+  }
+  .profile-btn {
+    width: 100%;
+    margin-top: 1rem;
+  }
+  .edit-profile {
+    margin: 1.3rem auto;
+    padding: 1.3rem;
+  }
+  .button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+  .button-group .btn {
+    width: 100%;
+  }
+  .input-wrapper {
+    max-width: 100%;
+  }
+}/*# sourceMappingURL=Profile.css.map */

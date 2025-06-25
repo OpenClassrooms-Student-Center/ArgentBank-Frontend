@@ -1,0 +1,94 @@
+/* ==========================
+   Transactions Page Styles
+========================== */
+.transactions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  width: 80%;
+  padding: 2rem 0;
+  box-sizing: border-box;
+}
+@media (min-width: 400px) {
+  .transactions {
+    width: 60%;
+  }
+}
+@media (max-width: 768px) {
+  .transactions {
+    width: 100%;
+    padding: 1.3rem;
+  }
+}
+
+/* ==========================
+   Account Info Block
+========================== */
+.account {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #fff;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .account {
+    padding: 1.3rem;
+  }
+}
+
+.account-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.account-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00bc77;
+  margin-bottom: 0.25rem;
+}
+
+.account-amount-description {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ==========================
+   Button Styles
+========================== */
+.transaction-button {
+  padding: 10px 20px;
+  background-color: #00bc77;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+  align-self: flex-end;
+}
+.transaction-button:hover {
+  background-color: #00965d;
+}
+@media (min-width: 400px) {
+  .transaction-button {
+    width: 200px;
+  }
+}
+@media (max-width: 768px) {
+  .transaction-button {
+    width: 100%;
+    align-self: stretch;
+  }
+}/*# sourceMappingURL=Transaction.css.map */

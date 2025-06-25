@@ -1,0 +1,77 @@
+@use '../../Styles/variables' as variables;
+
+/* ========================
+   Transaction Item (Accordion)
+======================== */
+.transaction-item {
+    background-color: variables.$color-green;
+    color: variables.$color-gray-medium;
+    border-radius: variables.$size-m; // 5px
+    overflow: hidden;
+    margin-bottom: variables.$space-xxl; // 1.5rem
+    transition: all 0.3s ease;
+
+    /* === Bandeau principal === */
+    .transaction-main {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: variables.$space-base variables.$space-xxl;
+        cursor: pointer;
+
+        span {
+            flex: 1;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .arrow {
+            flex: 0 0 variables.$size-3xl; // 40px
+            text-align: right;
+
+            i {
+                font-size: variables.$space-base;
+                color: variables.$color-white;
+                transition: transform 0.3s ease;
+            }
+        }
+    }
+
+    /* === Détails affichés au clic === */
+    .transaction-details {
+        background-color: variables.$color-green-light;
+        padding: variables.$space-xxl;
+        display: flex;
+        flex-direction: column;
+        gap: variables.$space-base;
+
+        .detail-label {
+            font-weight: bold;
+            font-size: variables.$space-base;
+            color: variables.$color-white;
+            align-self: start;
+        }
+    }
+
+    /* 📱 Responsive Mobile */
+    @media (max-width: variables.$breakpoint-md) {
+        .transaction-main {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: variables.$space-s;
+
+            span {
+                width: 100%;
+                text-align: left;
+            }
+
+            .arrow {
+                align-self: flex-end;
+            }
+        }
+
+        .transaction-details {
+            padding: variables.$space-xl;
+        }
+    }
+}

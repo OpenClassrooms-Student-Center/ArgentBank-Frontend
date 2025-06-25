@@ -1,0 +1,98 @@
+@use '../../../Styles/variables' as variables;
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: variables.$color-white;
+    padding: variables.$space-base variables.$space-2xl;
+    border-bottom: variables.$size-xs solid variables.$color-bg-light;
+    position: relative;
+}
+
+.main-nav-logo img {
+    max-height: variables.$size-3xl; // 40px
+}
+
+/* ============ Desktop Nav ============ */
+.main-nav-items {
+    display: flex;
+    align-items: center;
+    gap: variables.$space-xxl;
+
+    .main-nav-user {
+        font-weight: 600;
+        color: variables.$color-green;
+        font-size: variables.$space-base;
+
+        i {
+            margin-right: variables.$space-s;
+        }
+    }
+
+    .icon {
+        font-size: variables.$space-xl;
+        color: variables.$color-green;
+        cursor: pointer;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: variables.$color-dark-green;
+        }
+    }
+
+    .logout:hover {
+        color: variables.$color-error;
+    }
+}
+
+/* ============ Burger Button ============ */
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+
+    .bar {
+        width: 22px;
+        height: 3px;
+        background-color: variables.$color-green;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+}
+
+/* ============ Mobile Responsive ============ */
+@media (max-width: 480px) {
+    .main-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+    }
+
+    .burger {
+        display: flex;
+        margin-left: auto;
+        margin-top: -1.5rem; // remonte un peu le burger si besoin
+    }
+
+    .main-nav-items {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: variables.$space-base;
+        width: 100%;
+        margin-top: -0.5rem; // 🔼 colle le menu juste sous le logo
+
+        .main-nav-user {
+            margin-bottom: variables.$space-xs;
+        }
+    }
+
+    .main-nav-items.open {
+        display: flex;
+    }
+}
